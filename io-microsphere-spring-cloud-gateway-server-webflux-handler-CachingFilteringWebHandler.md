@@ -21,7 +21,7 @@ public class CachingFilteringWebHandler extends FilteringWebHandler implements D
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.5-SNAPSHOT`
+- **Current Project Version:** `0.2.7-SNAPSHOT`
 
 ## Version Compatibility
 

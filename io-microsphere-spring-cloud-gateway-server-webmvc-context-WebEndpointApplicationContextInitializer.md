@@ -19,7 +19,7 @@ public class WebEndpointApplicationContextInitializer implements ApplicationCont
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.5-SNAPSHOT`
+- **Current Project Version:** `0.2.7-SNAPSHOT`
 
 ## Version Compatibility
 
