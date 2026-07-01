@@ -11,7 +11,7 @@ The `ApplicationContextInitializer` for WebEndpoint
 ### Declaration
 
 ```java
-public class WebEndpointApplicationContextInitializer implements ApplicationContextInitializer<ConfigurableApplicationContext>
+public class WebEndpointApplicationContextInitializer extends ConfigurableApplicationContextInitializer
 ```
 
 **Author:** Mercy
@@ -52,14 +52,6 @@ Add the following dependency to your `pom.xml`:
 ```java
 import io.microsphere.spring.cloud.gateway.server.webmvc.context.WebEndpointApplicationContextInitializer;
 ```
-
-## API Reference
-
-### Public Methods
-
-| Method | Description |
-|--------|-------------|
-| `initialize` |  |
 
 ## See Also
 
