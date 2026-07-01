@@ -9,7 +9,7 @@
 - [ConfigUtils](io-microsphere-spring-cloud-gateway-commons-config-ConfigUtils)
 - [RouteConstants](io-microsphere-spring-cloud-gateway-commons-constants-RouteConstants)
 - [WebEndpointConfig](io-microsphere-spring-cloud-gateway-commons-config-WebEndpointConfig)
-- [WebEndpointConfigurationPropertiesBindHandlerAdvisor](io-microsphere-spring-cloud-gateway-commons-config-WebEndpointConfigurationPropertiesBindHandlerAdvisor)
+- [WebEndpointConfigurationPropertiesBindListener](io-microsphere-spring-cloud-gateway-commons-config-WebEndpointConfigurationPropertiesBindListener)
 
 **spring-cloud-gateway-server-webflux**
 

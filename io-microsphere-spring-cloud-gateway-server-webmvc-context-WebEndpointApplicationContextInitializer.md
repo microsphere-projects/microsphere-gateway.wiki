@@ -19,7 +19,7 @@ public class WebEndpointApplicationContextInitializer implements ApplicationCont
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.10-SNAPSHOT`
+- **Current Project Version:** `0.2.11-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -64,7 +64,7 @@ import io.microsphere.spring.cloud.gateway.server.webmvc.context.WebEndpointAppl
 ## See Also
 
 - `ApplicationContextInitializer`
-- `WebEndpointConfigurationPropertiesBindHandlerAdvisor`
+- `WebEndpointConfigurationPropertiesBindListener`
 
 ---
 

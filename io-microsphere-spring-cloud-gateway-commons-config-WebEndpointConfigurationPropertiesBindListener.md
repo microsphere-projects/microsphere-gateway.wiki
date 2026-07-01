@@ -1,17 +1,17 @@
-# WebEndpointConfigurationPropertiesBindHandlerAdvisor
+# WebEndpointConfigurationPropertiesBindListener
 
 **Type:** `Class` | **Module:** `microsphere-spring-cloud-gateway-commons` | **Package:** `io.microsphere.spring.cloud.gateway.commons.config` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-spring-cloud-gateway-commons/src/main/java/io/microsphere/spring/cloud/gateway/commons/config/WebEndpointConfigurationPropertiesBindHandlerAdvisor.java`](https://github.com/microsphere-projects/microsphere-gateway/blob/main/microsphere-spring-cloud-gateway-commons/src/main/java/io/microsphere/spring/cloud/gateway/commons/config/WebEndpointConfigurationPropertiesBindHandlerAdvisor.java)
+> **Source:** [`microsphere-spring-cloud-gateway-commons/src/main/java/io/microsphere/spring/cloud/gateway/commons/config/WebEndpointConfigurationPropertiesBindListener.java`](https://github.com/microsphere-projects/microsphere-gateway/blob/main/microsphere-spring-cloud-gateway-commons/src/main/java/io/microsphere/spring/cloud/gateway/commons/config/WebEndpointConfigurationPropertiesBindListener.java)
 
 ## Overview
 
-The `ConfigurationPropertiesBindHandlerAdvisor` class for `WebEndpointConfig`
+The `BindListener` class for `WebEndpointConfig`
 
 ### Declaration
 
 ```java
-public class WebEndpointConfigurationPropertiesBindHandlerAdvisor implements ConfigurationPropertiesBindHandlerAdvisor,
+public class WebEndpointConfigurationPropertiesBindListener implements BindListener, EnvironmentAware
 ```
 
 **Author:** Mercy
@@ -19,7 +19,7 @@ public class WebEndpointConfigurationPropertiesBindHandlerAdvisor implements Con
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.10-SNAPSHOT`
+- **Current Project Version:** `0.2.11-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -50,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.spring.cloud.gateway.commons.config.WebEndpointConfigurationPropertiesBindHandlerAdvisor;
+import io.microsphere.spring.cloud.gateway.commons.config.WebEndpointConfigurationPropertiesBindListener;
 ```
 
 ## API Reference
@@ -59,12 +59,13 @@ import io.microsphere.spring.cloud.gateway.commons.config.WebEndpointConfigurati
 
 | Method | Description |
 |--------|-------------|
-| `apply` |  |
 | `onFinish` |  |
 | `setEnvironment` |  |
 
 ## See Also
 
+- `BindListener`
+- `ListenableBindHandlerAdapter`
 - `ConfigurationPropertiesBindHandlerAdvisor`
 - `WebEndpointConfig`
 

@@ -4,7 +4,7 @@ Welcome to the **Microsphere Gateway** wiki! This documentation is auto-generate
 
 ## Project Information
 
-- **Current Version:** `0.2.10-SNAPSHOT`
+- **Current Version:** `0.2.11-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-gateway](https://github.com/microsphere-projects/microsphere-gateway)
@@ -22,7 +22,7 @@ Welcome to the **Microsphere Gateway** wiki! This documentation is auto-generate
 
 - 📦 [ConfigUtils](io-microsphere-spring-cloud-gateway-commons-config-ConfigUtils) - Class - Since 1.0.0
 - 📦 [WebEndpointConfig](io-microsphere-spring-cloud-gateway-commons-config-WebEndpointConfig) - Class - Since 1.0.0
-- 📦 [WebEndpointConfigurationPropertiesBindHandlerAdvisor](io-microsphere-spring-cloud-gateway-commons-config-WebEndpointConfigurationPropertiesBindHandlerAdvisor) - Class - Since 1.0.0
+- 📦 [WebEndpointConfigurationPropertiesBindListener](io-microsphere-spring-cloud-gateway-commons-config-WebEndpointConfigurationPropertiesBindListener) - Class - Since 1.0.0
 
 **`io.microsphere.spring.cloud.gateway.commons.constants`**
 
