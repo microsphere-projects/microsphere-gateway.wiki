@@ -64,7 +64,6 @@ import io.microsphere.spring.cloud.gateway.server.webflux.autoconfigure.WebEndpo
 ## See Also
 
 - `WebEndpointMappingGlobalFilter`
-- `GatewayAutoConfiguration`
 
 ---
 

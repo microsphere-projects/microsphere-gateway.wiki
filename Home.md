@@ -34,6 +34,7 @@ Welcome to the **Microsphere Gateway** wiki! This documentation is auto-generate
 
 **`io.microsphere.spring.cloud.gateway.server.webflux.annotation`**
 
+- 🏷️ [ConditionalOnGatewayAvailable](io-microsphere-spring-cloud-gateway-server-webflux-annotation-ConditionalOnGatewayAvailable) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnGatewayEnabled](io-microsphere-spring-cloud-gateway-server-webflux-annotation-ConditionalOnGatewayEnabled) - Annotation - Since 1.0.0
 
 **`io.microsphere.spring.cloud.gateway.server.webflux.autoconfigure`**

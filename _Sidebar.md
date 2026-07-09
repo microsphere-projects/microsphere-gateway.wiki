@@ -14,6 +14,7 @@
 **spring-cloud-gateway-server-webflux**
 
 - [CachingFilteringWebHandler](io-microsphere-spring-cloud-gateway-server-webflux-handler-CachingFilteringWebHandler)
+- [ConditionalOnGatewayAvailable](io-microsphere-spring-cloud-gateway-server-webflux-annotation-ConditionalOnGatewayAvailable)
 - [ConditionalOnGatewayEnabled](io-microsphere-spring-cloud-gateway-server-webflux-annotation-ConditionalOnGatewayEnabled)
 - [DefaultGatewayFilterChain](io-microsphere-spring-cloud-gateway-server-webflux-filter-DefaultGatewayFilterChain)
 - [DisabledHeartbeatEventRouteRefreshListenerInterceptor](io-microsphere-spring-cloud-gateway-server-webflux-event-DisabledHeartbeatEventRouteRefreshListenerInterceptor)
