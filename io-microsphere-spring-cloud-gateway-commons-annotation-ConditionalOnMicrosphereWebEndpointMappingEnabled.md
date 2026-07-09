@@ -7,7 +7,7 @@
 ## Overview
 
 The conditional annotation meta-annotates `ConditionalOnProperty @ConditionalOnProperty` for
-Microsphere Spring Cloud Gateway enabled.
+Microsphere Spring Cloud Gateway's `WebEndpointMapping` enabled.
 
 ### Declaration
 
@@ -20,7 +20,7 @@ public @interface ConditionalOnMicrosphereWebEndpointMappingEnabled
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.11-SNAPSHOT`
+- **Current Project Version:** `0.2.14-SNAPSHOT`
 
 ## Version Compatibility
 
