@@ -29,6 +29,7 @@
 
 **spring-cloud-gateway-server-webmvc**
 
+- [ConditionalOnGatewayServerMvcAvailable](io-microsphere-spring-cloud-gateway-server-webmvc-annotation-ConditionalOnGatewayServerMvcAvailable)
 - [ConditionalOnGatewayServerMvcEnabled](io-microsphere-spring-cloud-gateway-server-webmvc-annotation-ConditionalOnGatewayServerMvcEnabled)
 - [GatewayPropertyConstants](io-microsphere-spring-cloud-gateway-server-webmvc-constants-GatewayPropertyConstants)
 - [WebEndpointApplicationContextInitializer](io-microsphere-spring-cloud-gateway-server-webmvc-context-WebEndpointApplicationContextInitializer)

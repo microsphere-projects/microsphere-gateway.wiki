@@ -73,6 +73,7 @@ Welcome to the **Microsphere Gateway** wiki! This documentation is auto-generate
 
 **`io.microsphere.spring.cloud.gateway.server.webmvc.annotation`**
 
+- 🏷️ [ConditionalOnGatewayServerMvcAvailable](io-microsphere-spring-cloud-gateway-server-webmvc-annotation-ConditionalOnGatewayServerMvcAvailable) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnGatewayServerMvcEnabled](io-microsphere-spring-cloud-gateway-server-webmvc-annotation-ConditionalOnGatewayServerMvcEnabled) - Annotation - Since 1.0.0
 
 **`io.microsphere.spring.cloud.gateway.server.webmvc.autoconfigure`**
