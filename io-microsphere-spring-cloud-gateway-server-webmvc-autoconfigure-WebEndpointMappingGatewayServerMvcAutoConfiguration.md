@@ -19,7 +19,7 @@ public class WebEndpointMappingGatewayServerMvcAutoConfiguration
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.14-SNAPSHOT`
+- **Current Project Version:** `0.2.15-SNAPSHOT`
 
 ## Version Compatibility
 
