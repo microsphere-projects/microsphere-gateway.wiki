@@ -20,7 +20,7 @@ public class DisabledHeartbeatEventRouteRefreshListenerInterceptor implements Ap
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.17-SNAPSHOT`
+- **Current Project Version:** `0.2.19-SNAPSHOT`
 
 ## Version Compatibility
 
